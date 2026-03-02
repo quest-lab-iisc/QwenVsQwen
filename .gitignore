@@ -1,0 +1,18 @@
+# Virtual environment
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Environment variables
+.env
+
+# Data and results
+benchmarks/*/
+!benchmarks/*/data.jsonl
+outputs/
+*.csv
+
+# OS files
+.DS_Store
