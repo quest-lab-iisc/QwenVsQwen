@@ -11,8 +11,6 @@ import itertools
 import datasets
 datasets.utils.logging.disable_progress_bar()
 
-VERSION = '0.1.0'
-
 """
 1. What the script does:
    Primary benchmarking script for Qwen3 models using direct inference.
