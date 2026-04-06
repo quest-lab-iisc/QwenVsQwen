@@ -1,0 +1,58 @@
+# Secrets and local env
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+*.egg-info/
+build/
+dist/
+pip-wheel-metadata/
+
+# Logs and temp
+*.log
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# Local benchmark/runtime logs
+benchmark_debug.log
+benchmarks/benchmark_debug.log
+
+# Generated benchmark artifacts
+benchmarks/**/thinking_traces.jsonl
+benchmarks/**/*_CR_output*.csv
+benchmarks/**/*_NToutput*.csv
+benchmarks/**/merged_*_verdicts.csv
+
+# Keep benchmark source data if present
+!benchmarks/**/data.jsonl
+
+# Large model/binary artifacts
+*.gguf
+*.safetensors
+Qwen3-235B-GGUF/
+
+# llama.cpp local build artifacts
+llama.cpp/build/
+llama.cpp/out/
+llama.cpp/.cache/
+llama.cpp/.venv/
+
+# Optional: duplicated scripts under new/
+new/benchmarks/**/thinking_traces.jsonl
+new/benchmarks/**/*_CR_output*.csv
+new/benchmarks/**/*_NToutput*.csv
+new/benchmarks/**/merged_*_verdicts.csv
